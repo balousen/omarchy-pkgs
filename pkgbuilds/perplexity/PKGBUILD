@@ -5,7 +5,7 @@
 # from that repository's package index.
 
 pkgname=perplexity
-pkgver=26.12.0+build211068
+pkgver=26.12.2+build22
 pkgrel=1
 pkgdesc="Official Perplexity desktop app"
 arch=('x86_64' 'aarch64')
@@ -82,8 +82,8 @@ source_x86_64=("${_deb_x86_64}::${_pool}/${_deb_x86_64//+/%2B}")
 source_aarch64=("${_deb_aarch64}::${_pool}/${_deb_aarch64//+/%2B}")
 noextract=("${_deb_x86_64}" "${_deb_aarch64}")
 sha256sums=('b180ca6fbd268712a277a34d4215f176001c0031a4f6360686458623f47fad65')
-sha256sums_x86_64=('cfafe378bfd20a18bf9dee850b85bea5db271f5194dcffddda4694d01b5cea17')
-sha256sums_aarch64=('9d80c320f53813586739210d8ce14c2956c7eeef4c537c162c77169e3841ac05')
+sha256sums_x86_64=('d5f003d8b61bb95d293a28f97927d898c47a5e5b370ff90ddbdc368069057f85')
+sha256sums_aarch64=('1c954c23f7779e8ed430ec6132788697fef190dda13cf15c768b59d000b626c9')
 
 package() {
   cd "${srcdir}"
